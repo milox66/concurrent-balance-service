@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: concurrent-balance-service
+  threads:
+    virtual:
+      enabled: true   # Tomcat request threads become virtual threads (Java 21)
+server:
+  port: 8080
